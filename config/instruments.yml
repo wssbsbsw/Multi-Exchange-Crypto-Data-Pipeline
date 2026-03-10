@@ -1,0 +1,116 @@
+binance:
+  spot:
+    - symbol: BTCUSDT
+      unified_symbol: BTC_SPOT_USDT
+      base_asset: BTC
+      quote_asset: USDT
+    - symbol: ETHUSDT
+      unified_symbol: ETH_SPOT_USDT
+      base_asset: ETH
+      quote_asset: USDT
+    - symbol: SOLUSDT
+      unified_symbol: SOL_SPOT_USDT
+      base_asset: SOL
+      quote_asset: USDT
+  usdm:
+    - symbol: BTCUSDT
+      pair: BTCUSDT
+      unified_symbol: BTC_PERPETUAL_USDT
+      base_asset: BTC
+      quote_asset: USDT
+    - symbol: ETHUSDT
+      pair: ETHUSDT
+      unified_symbol: ETH_PERPETUAL_USDT
+      base_asset: ETH
+      quote_asset: USDT
+    - symbol: SOLUSDT
+      pair: SOLUSDT
+      unified_symbol: SOL_PERPETUAL_USDT
+      base_asset: SOL
+      quote_asset: USDT
+  coinm:
+    - symbol: BTCUSD_PERP
+      pair: BTCUSD
+      unified_symbol: BTC_PERPETUAL_USD
+      base_asset: BTC
+      quote_asset: USD
+    - symbol: ETHUSD_PERP
+      pair: ETHUSD
+      unified_symbol: ETH_PERPETUAL_USD
+      base_asset: ETH
+      quote_asset: USD
+
+okx:
+  spot:
+    - symbol: BTC-USDT
+      unified_symbol: BTC_SPOT_USDT
+      base_asset: BTC
+      quote_asset: USDT
+    - symbol: ETH-USDT
+      unified_symbol: ETH_SPOT_USDT
+      base_asset: ETH
+      quote_asset: USDT
+    - symbol: SOL-USDT
+      unified_symbol: SOL_SPOT_USDT
+      base_asset: SOL
+      quote_asset: USDT
+  swap:
+    - symbol: BTC-USDT-SWAP
+      index_symbol: BTC-USDT
+      unified_symbol: BTC_PERPETUAL_USDT
+      base_asset: BTC
+      quote_asset: USDT
+    - symbol: ETH-USDT-SWAP
+      index_symbol: ETH-USDT
+      unified_symbol: ETH_PERPETUAL_USDT
+      base_asset: ETH
+      quote_asset: USDT
+    - symbol: SOL-USDT-SWAP
+      index_symbol: SOL-USDT
+      unified_symbol: SOL_PERPETUAL_USDT
+      base_asset: SOL
+      quote_asset: USDT
+
+coinbase:
+  spot:
+    - symbol: BTC-USD
+      unified_symbol: BTC_SPOT_USD
+      base_asset: BTC
+      quote_asset: USD
+    - symbol: ETH-USD
+      unified_symbol: ETH_SPOT_USD
+      base_asset: ETH
+      quote_asset: USD
+    - symbol: SOL-USD
+      unified_symbol: SOL_SPOT_USD
+      base_asset: SOL
+      quote_asset: USD
+  derivatives: []
+
+gate:
+  spot:
+    - symbol: BTC_USDT
+      unified_symbol: BTC_SPOT_USDT
+      base_asset: BTC
+      quote_asset: USDT
+    - symbol: ETH_USDT
+      unified_symbol: ETH_SPOT_USDT
+      base_asset: ETH
+      quote_asset: USDT
+    - symbol: SOL_USDT
+      unified_symbol: SOL_SPOT_USDT
+      base_asset: SOL
+      quote_asset: USDT
+  futures:
+    - symbol: BTC_USDT
+      unified_symbol: BTC_PERPETUAL_USDT
+      base_asset: BTC
+      quote_asset: USDT
+    - symbol: ETH_USDT
+      unified_symbol: ETH_PERPETUAL_USDT
+      base_asset: ETH
+      quote_asset: USDT
+    - symbol: SOL_USDT
+      unified_symbol: SOL_PERPETUAL_USDT
+      base_asset: SOL
+      quote_asset: USDT

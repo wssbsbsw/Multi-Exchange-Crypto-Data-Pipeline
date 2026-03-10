@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.venv/
+venv/
+data/raw/
+# Data & Storage (Prevents uploading large binary/data files)
+data/raw/
+data/processed/
+database/
+*.csv
+*.sqlite
+*.db
+
+# Machine Learning & Models
+saved_models/
+*.pkl
+*.joblib
+
+# Data & Notebooks
+.ipynb_checkpoints/
+
+# Virtual Environment
+.venv/
+venv/
